@@ -1,0 +1,7 @@
+Documentação inicial do projeto de software.
+
+Este projeto foi criado para demonstrar o uso de um repositório remoto
+para controle de artefatos e colaboração entre membros da equipe.
+
+Autor: Gabriel
+Data: 2026
